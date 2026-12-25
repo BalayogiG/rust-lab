@@ -7,6 +7,7 @@ Small programs written while learning Rust. Each file in `src/bin/` is a standal
 | `hello_world` | Printing a line |
 | `immutable_variable` | Variables can't be reassigned by default |
 | `mutable_variable` | `let mut` allows reassignment |
+| `datatypes_in_rust` | Integers, floats, `bool`, `char`, tuples, arrays, strings, vectors, slices |
 
 ## Run
 
