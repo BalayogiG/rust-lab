@@ -8,6 +8,7 @@ Small programs written while learning Rust. Each file in `src/bin/` is a standal
 | `immutable_variable` | Variables can't be reassigned by default |
 | `mutable_variable` | `let mut` allows reassignment |
 | `datatypes_in_rust` | Integers, floats, `bool`, `char`, tuples, arrays, strings, vectors, slices |
+| `constants_in_rust` | `const` with explicit types, compile-time expressions, `const` vs `let mut` |
 
 ## Run
 
