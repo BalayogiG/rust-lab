@@ -67,4 +67,12 @@ fn main() {
         }
         println!("Value: {i}");
     }
+
+    // 8. if let - matches a pattern and binds variables.
+    // Useful for working with Option and Result types.
+    let number = Some(10);
+
+    if let Some(value) = number {
+        println!("Value: {}", value);
+    }
 }
