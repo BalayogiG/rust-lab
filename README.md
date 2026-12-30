@@ -9,13 +9,17 @@ Small programs written while learning Rust. Each file in `src/bin/` is a standal
 | `mutable_variable` | `let mut` allows reassignment |
 | `datatypes_in_rust` | Integers, floats, `bool`, `char`, tuples, arrays, strings, vectors, slices |
 | `constants_in_rust` | `const` with explicit types, compile-time expressions, `const` vs `let mut` |
+| `control_flow_in_rust` | `if` expressions, `match`, `loop`, `while`, `for`, `break`, and `continue` |
 
 ## Run
 
-Needs Rust 1.85 or newer (2024 edition).
+Requires Rust 1.85 or newer (2024 edition).
+
+To run an example, use its name from the table.
 
 ```sh
 cargo run --bin hello_world
+cargo run --bin control_flow_in_rust
 ```
 
-**Note:** `immutable_variable` fails to compile on purpose, to show error `E0384`. For the same reason, a plain `cargo build` fails too.
+All examples build with `cargo build`. To see error `E0384`, add `x = 6;` after the `println!` call in [immutable_variable.rs](src/bin/immutable_variable.rs) and run `cargo check --bin immutable_variable`. Rust rejects the reassignment because `x` is immutable.
