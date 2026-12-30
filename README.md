@@ -9,7 +9,7 @@ Small programs written while learning Rust. Each file in `src/bin/` is a standal
 | `mutable_variable` | `let mut` allows reassignment |
 | `datatypes_in_rust` | Integers, floats, `bool`, `char`, tuples, arrays, strings, vectors, slices |
 | `constants_in_rust` | `const` with explicit types, compile-time expressions, `const` vs `let mut` |
-| `control_flow_in_rust` | `if` expressions, `match`, `loop`, `while`, `for`, `break`, and `continue` |
+| `control_flow_in_rust` | `if` expressions, `if let` with `Option`, `match`, `loop`, `while`, `for`, `break`, and `continue` |
 
 ## Run
 
